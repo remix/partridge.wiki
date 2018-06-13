@@ -1,15 +1,15 @@
-# Install Python 3
+## Install Python 3
 
 TODO
 
-# Create a `virtualenv`
+## Create a `virtualenv`
 
 TODO
 
-# Install packages
+## Install packages
 
 TODO
 
-# Run Jupyter notebook server
+## Run Jupyter notebook server
 
 TODO
