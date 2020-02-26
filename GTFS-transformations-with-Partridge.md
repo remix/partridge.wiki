@@ -7,3 +7,4 @@ This page links to gists containing Jupyter notebooks with transformations to GT
 * [Rewrite a feed to clean up formatting issues](https://gist.github.com/csb19815/659c8eba4742cc3f1b8f23d66a760a0c)
 * [If a feed has stop_code, replace the contents of stop_id with the contents of stop_code](https://gist.github.com/csb19815/5bf7923ffb1ce7ec155ac9a94a83ea70)
 * [Diff the number of service hours in two feeds](https://gist.github.com/csb19815/476335cb299ddb3d5a1a4b898424bb35)
+* [Investigate the the distance in meters of each stop to the closest point on a shape](https://gist.github.com/sgoel/bff9384129974967817404abe80e7c6a)
