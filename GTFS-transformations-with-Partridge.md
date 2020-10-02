@@ -9,3 +9,4 @@ This page links to gists containing Jupyter notebooks with transformations to GT
 * [Diff the number of service hours in two feeds](https://gist.github.com/csb19815/476335cb299ddb3d5a1a4b898424bb35)
 * [Investigate the the distance in meters of each stop to the closest point on a shape](https://gist.github.com/sgoel/bff9384129974967817404abe80e7c6a)
 * [Convert frequencies.txt to an equivalent trips.txt](https://gist.github.com/invisiblefunnel/6c9f3a9b537d3f0ad192c24777b6ae57)
+* [Calculate headway for a stop](https://gist.github.com/invisiblefunnel/6015e65684325281e65fa9339a78229b)
