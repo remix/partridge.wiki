@@ -1,1 +1,1 @@
-See this project's [README](/remix/partridge#Examples) for examples of how to work with Partridge.
+See this project's [README](/remix/partridge#examples) for examples of how to work with Partridge.
